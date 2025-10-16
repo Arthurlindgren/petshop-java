@@ -1,0 +1,11 @@
+# Ignorar arquivos de compilação Java
+*.class
+
+# Ignorar pastas de build comuns
+/out/
+/target/
+/build/
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
